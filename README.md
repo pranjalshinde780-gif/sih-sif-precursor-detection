@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # AI/NLP Engine to Detect Serious Injury & Fatality (SIF) Precursors in OIL Safety Reports
 
 **Smart India Hackathon (SIH 2026)**  
