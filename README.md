@@ -311,6 +311,4 @@ This project is a prototype decision-support system. Its predictions should be r
 
 **Smart India Hackathon 2026**
 
-**Problem Statement:** AI/NLP Engine to Detect Serious Injury & Fatality (SIF) Precursors in OIL's Unsafe-Act/Unsafe-Condition and Near-Miss Reports.
-
->>>>>>> ca412eecf5345f9d4b4b90392904b70c8d572561
+**Problem Statement:** AI/NLP Engine to Detect Serious Injury & Fatality (SIF) Precursors in OIL's Unsafe-Act/Unsafe-Condition and Near-Miss Reports
